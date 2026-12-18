@@ -28,16 +28,24 @@
 
 
 #String - A series of text => Alphanumerical characters a-z,A-Z, 0-9, !@#$%^&*()_+:"<>?,./`~ "
-name = "victor"
-food = "Pizza"
-school = "strathmore"
-role = "student"
+#name = "victor"
+#food = "Pizza"
+#school = "strathmore"
+#role = "student"
 
-print(f"My name is {name}")
-print(f"my favourite  food is {food}")
-print(f"I currently study at {school} university")
-print(f"my current role at {school} is {role}")
+#print(f"My name is {name}")
+#print(f"my favourite  food is {food}")
+#print(f"I currently study at {school} university")
+#print(f"my current role at {school} is {role}")
 
 
 
-# Boolean
+# Boolean - binary, has 2 states => true or false
+online  = True
+
+passed = False
+for_sale = True
+
+print(f"is Jim currently online: {online}")
+print(f"Did Collin pass his exam: {passed}")
+print(f"Is the washing machine for sale: {for_sale}")
