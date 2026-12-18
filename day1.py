@@ -46,6 +46,22 @@ online  = True
 passed = False
 for_sale = True
 
-print(f"is Jim currently online: {online}")
-print(f"Did Collin pass his exam: {passed}")
-print(f"Is the washing machine for sale: {for_sale}")
+#print(f"is Jim currently online: {online}")
+#print(f"Did Collin pass his exam: {passed}")
+#print(f"Is the washing machine for sale: {for_sale}")
+
+if for_sale:
+    print("The carpet is for sale")
+else:
+    print("The carpet is not for sale")
+    
+if passed:
+    print("The student passed")
+else:
+    print("The student did not pass")
+    
+if online:
+    print("The student is online ")
+else:
+    print("The student is not online")
+    
