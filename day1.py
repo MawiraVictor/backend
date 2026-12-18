@@ -18,12 +18,26 @@
 
 
 # Float - Variables in decimal portion
-gpa = 3.8
-distance  = 42.8
-price  = 45.99
+#gpa = 3.8
+#distance  = 42.8
+#price  = 45.99
 
-print(f"my current gpa is {gpa} ")
-print(f"I ran {distance} kilometers in 3 hours")
-print(f"my shoes cost {price} dollars")
+#print(f"my current gpa is {gpa} ")
+#print(f"I ran {distance} kilometers in 3 hours")
+#print(f"my shoes cost {price} dollars")
+
+
+#String - A series of text => Alphanumerical characters a-z,A-Z, 0-9, !@#$%^&*()_+:"<>?,./`~ "
+name = "victor"
+food = "Pizza"
+school = "strathmore"
+role = "student"
+
+print(f"My name is {name}")
+print(f"my favourite  food is {food}")
+print(f"I currently study at {school} university")
+print(f"my current role at {school} is {role}")
+
+
 
 # Boolean
