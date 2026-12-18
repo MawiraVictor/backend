@@ -8,14 +8,22 @@
 
 # Data Types
 # Integer
-age = 21
-player = 3
-quantity = 5
+#age = 21
+#player = 3
+#quantity = 5
 
-print (f"you are {age} years old")
-print (f"there are {player} players on the pitch")
-print (f"Go and buy {quantity} mangos in the supermarket")
+#print (f"you are {age} years old")
+#print (f"there are {player} players on the pitch")
+#print (f"Go and buy {quantity} mangos in the supermarket")
 
-# String
-# Float
+
+# Float - Variables in decimal portion
+gpa = 3.8
+distance  = 42.8
+price  = 45.99
+
+print(f"my current gpa is {gpa} ")
+print(f"I ran {distance} kilometers in 3 hours")
+print(f"my shoes cost {price} dollars")
+
 # Boolean
